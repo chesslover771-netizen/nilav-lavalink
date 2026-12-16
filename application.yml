@@ -12,26 +12,26 @@ lavalink:
     password: "${LAVALINK_PASSWORD:youshallnotpass}"
     sources:
       youtube: false
-      bandcamp: true
+      bandcamp: false
       soundcloud: true
-      twitch: true
-      vimeo: true
+      twitch: false
+      vimeo: false
       http: true
       local: false
     filters:
       volume: true
       equalizer: true
-      karaoke: true
+      karaoke: false
       timescale: true
-      tremolo: true
-      vibrato: true
-      distortion: true
-      rotation: true
-      channelMix: true
-      lowPass: true
-    bufferDurationMs: 400
-    frameBufferDurationMs: 5000
-    opusEncodingQuality: 10
+      tremolo: false
+      vibrato: false
+      distortion: false
+      rotation: false
+      channelMix: false
+      lowPass: false
+    bufferDurationMs: 1500
+    frameBufferDurationMs: 8000
+    opusEncodingQuality: 7
     resamplingQuality: LOW
     trackStuckThresholdMs: 10000
     useSeekGhosting: true
@@ -50,8 +50,6 @@ plugins:
     clients:
       - MUSIC
       - ANDROID_VR
-      - WEB
-      - WEBEMBEDDED
       - TVHTML5_SIMPLY
   lavasrc:
     providers:
@@ -72,4 +70,4 @@ plugins:
 logging:
   level:
     root: INFO
-    lavalink: INFO
+    lavalink: WARN
