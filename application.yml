@@ -55,7 +55,7 @@ plugins:
     oauth:
       enabled: true
       refreshToken: "${YOUTUBE_REFRESH_TOKEN:}"
-      skipInitialization: false
+      skipInitialization: true
   lavasrc:
     providers:
       - "ytmsearch:\"%ISRC%\""
