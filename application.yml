@@ -48,14 +48,15 @@ plugins:
     allowDirectVideoIds: true
     allowDirectPlaylistIds: true
     clients:
-      - TVHTML5_SIMPLY
-      - MUSIC
-      - ANDROID_VR
+      - MWEB
       - WEB
+      - ANDROID_VR
+      - MUSIC
+    pot:
+      token: "${YOUTUBE_PO_TOKEN:}"
+      visitorData: "${YOUTUBE_VISITOR_DATA:}"
     oauth:
-      enabled: true
-      refreshToken: "${YOUTUBE_REFRESH_TOKEN:}"
-      skipInitialization: true
+      enabled: false
   lavasrc:
     providers:
       - "ytmsearch:\"%ISRC%\""
@@ -72,7 +73,7 @@ plugins:
       mediaAPIToken: "${APPLE_MUSIC_TOKEN:}"
       playlistLoadLimit: 2
       albumLoadLimit: 2
-
+      
 logging:
   level:
     root: INFO
